@@ -4,6 +4,8 @@ To add a person to the blacklist use the following endpoints:
 
 Parameter:
 
+***
+
 `{`
   `"Reason": "Blacklist Reason",`
   `"FirstName": "John",`
