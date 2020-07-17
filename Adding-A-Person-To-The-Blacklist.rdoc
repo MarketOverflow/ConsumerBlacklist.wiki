@@ -21,11 +21,9 @@ Parameter:
 }
 
 
-Response Code: 
-200
+Response Code: 200
 
-Response Body: 
-no content
+Response Body: no content
 
 CURL:
 
