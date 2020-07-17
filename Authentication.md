@@ -1,0 +1,1 @@
+The Consumer Blacklist API uses Basic Authentication.
