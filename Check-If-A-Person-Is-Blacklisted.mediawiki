@@ -50,12 +50,12 @@ A person is not blacklisted.
 |Description 
 |-
 |IsMatched
-|true if the person has been blacklisted by at least 1 consumer.
+|true if a consumer has been blacklisted by at least 1 lender.
 |-
 |BlacklistCount 
-|the number of consumers who have blacklisted said person. 
+|the number of lenders who have blacklisted the said consumer. 
 |-
 |Timestamps 
-|the list of consumers and timestamp of the blacklisted person.
+|the list of lenders and timestamp of the blacklisted consumer.
 |-}
 
