@@ -1,4 +1,4 @@
-To check if a person is blacklisted use the following endpoint:
+To check if a consumer is blacklisted use the following endpoint:
 
 POST /api/v1/blacklist/check
 
