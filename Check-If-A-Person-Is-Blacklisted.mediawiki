@@ -23,6 +23,8 @@ Response Code: 200
 
 Response Body:
 
+A person is blacklisted
+
 {
   "IsMatched": true,
   "BlacklistCount": 1,
@@ -33,6 +35,15 @@ Response Body:
     }
   ]
 }
+
+A person is not blacklisted.
+
+{
+  "IsMatched": false,
+  "BlacklistCount": 0,
+  "Timestamps": []
+}
+
 
 {|-
 |Field 
