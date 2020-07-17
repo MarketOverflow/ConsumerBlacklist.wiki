@@ -1,4 +1,4 @@
-To add a person to the blacklist use the following endpoints:
+To add a person to the blacklist use the following endpoint:
 
 POST /api/v1/blacklist
 
