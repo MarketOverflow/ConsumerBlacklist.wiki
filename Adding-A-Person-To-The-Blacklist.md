@@ -3,7 +3,7 @@ To add a person to the blacklist use the following endpoints:
 **POST** /api/v1/blacklist
 
 Parameter:
-{
+`{
     "Reason": "Blacklist Reason",
     "FirstName": "John",
     "LastName": "Doe",
@@ -17,8 +17,7 @@ Parameter:
     "City": "City",
     "StateCode": "NSW",
     "PostCode": "2001"
-}
-
+}`
 Response Code: 
 `200`
 
