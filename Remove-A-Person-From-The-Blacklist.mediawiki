@@ -1,0 +1,26 @@
+If you have added someone from the blacklist you can also remove him by using the following endpoint:
+
+POST /api/v1/blacklist/remove
+
+Parameters:
+
+{
+  "FirstName": "John",
+  "LastName": "Doe",
+  "Email": "john@doe.com",
+  "Phone": "01234567",
+  "DateOfBirth": "1980-12-25",
+  "DrivingLicense": "01234567",
+  "UnitNumber": "01",
+  "StreetNumber": "12",
+  "Street": "Street",
+  "City": "City",
+  "StateCode": "NSW",
+  "PostCode": "2001"
+}
+
+Response Code: 200
+
+Response Body: no content
+
+You can only remove persons you have added from the blacklist.
