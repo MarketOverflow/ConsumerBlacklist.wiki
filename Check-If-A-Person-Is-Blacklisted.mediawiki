@@ -1,0 +1,50 @@
+To check if a person is blacklisted use the following endpoint:
+
+POST /api/v1/blacklist/check
+
+Parameters:
+
+{
+  "FirstName": "John",
+  "LastName": "Doe",
+  "Email": "john@doe.com",
+  "Phone": "01234567",
+  "DateOfBirth": "1980-12-25",
+  "DrivingLicense": "01234567",
+  "UnitNumber": "01",
+  "StreetNumber": "12",
+  "Street": "Street",
+  "City": "City",
+  "StateCode": "NSW",
+  "PostCode": "2001"
+}
+
+Response Code: 200
+
+Response Body:
+
+{
+  "IsMatched": true,
+  "BlacklistCount": 1,
+  "Timestamps": [
+    {
+      "SubmittedBy": "test",
+      "DateSubmitted": "2020-01-17T14:51:33.3"
+    }
+  ]
+}
+
+
+{|-
+|Field 
+|Description 
+|-
+|IsMatched
+|true if the person has been blacklisted by at least 1 consumer.
+|-
+|BlacklistCount 
+|the number of consumers who have blacklisted said person. 
+|-
+|Timestamps 
+|the list of consumers and timestamp of the blacklisted person.
+|-}
