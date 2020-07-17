@@ -1,4 +1,4 @@
-If you have added someone from the blacklist you can also remove him by using the following endpoint:
+If you have added a consumer in the blacklist you can also remove him by using the following endpoint:
 
 POST /api/v1/blacklist/remove
 
@@ -22,5 +22,3 @@ Parameters:
 Response Code: 200
 
 Response Body: no content
-
-You can only remove persons you have added from the blacklist.
