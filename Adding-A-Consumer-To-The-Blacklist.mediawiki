@@ -20,6 +20,21 @@ Parameter:
   "PostCode": "2001"
 }
 
+{|-
+|Field 
+|Notes
+|-
+|DateOfBirth
+|Must be in yyyy-MM-dd format.
+|-
+|Reason
+|Valid values: 
+*Consumer has previously self banned 
+*Consumer has self banned
+*Consumer previously with a financial counsellor
+*Consumer did not pay the loan
+*Consumer went into Part9 Debt ag
+|-}
 
 Response Code: 200
 
