@@ -19,7 +19,17 @@ Parameters:
   "PostCode": "2001"
 }
 
+{|-
+|Field 
+|Notes
+|-
+|DateOfBirth
+|Must be in yyyy-MM-dd format.
+|-}
+
+
 Response Code: 200
+
 
 Response Body:
 
